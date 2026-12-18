@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>German verb test</title>
+<meta name="claude:search" content="Practice for a written test on 19 irregular German verbs. It shows one Slovak word and nothing else; you write, or say into the microphone, the Infinitiv, Präsens, Präteritum and Perfekt from memory, and it checks them. Has a quick translation drill between Slovak and the German infinitive, both ways, and a full mock test of all 19. White cards on a school-blue ground. Also: verb drill, vocabulary quiz, oral practice.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10162e);--ink:light-dark(#14225c,#e6ebff);--soft:light-dark(#53608f,#a5b0da);--rule:light-dark(#bccbf3,#3a4880);--red:light-dark(#d3202f,#ff7a80);--blue:light-dark(#2346c8,#1d2f86);--miss:light-dark(#ffe9ea,#4a2238);--ok:light-dark(#dfe8ff,#26397f);--line:light-dark(#2346c8,#8ea4ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.4 Andika,"Comic Neue",Verdana,sans-serif;overflow-x:clip}
+button,input,textarea{font:inherit;color:inherit;border-radius:8px}
+button{background:none;border:2px solid var(--rule);min-height:48px;padding:6px 16px;cursor:pointer}
+.main{background:#d3202f;border-color:#d3202f;color:#fff;font-weight:700;font-size:20px;min-height:60px;padding-inline:28px}
+.seg{display:inline-flex;border:2px solid var(--rule);border-radius:10px;overflow:hidden}.seg button{border:0;border-radius:0;min-height:44px;padding:4px 16px}.seg [aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:700}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.full{min-height:100%;background:var(--blue);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px 16px}
+.full>div{width:100%;max-width:640px}
+h1{font-size:clamp(34px,9vw,52px);line-height:1.05;margin:0 0 8px}.full p{margin:0 0 16px}
+#board{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:16px 0 8px;list-style:none}
+#board li{border:2px dashed #ffffff80;border-radius:8px;padding:6px 12px}#board .s1{background:#fff;border:2px solid #fff;color:#14225c;font-weight:700}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}.full .row button{min-height:60px;border-color:#ffffff80}
+.full .main,.full .row .main{background:#fff;border-color:#fff;color:#14225c}.full :focus-visible{outline-color:#fff}
+.full .seg{border-color:#ffffff80}.full .seg [aria-pressed=true]{background:#fff;color:#14225c}
+.note{font-size:14px;color:#dbe3ff}
+</style>
+<section id="home" class="full"><div>
+<h1>German verb test</h1><p>You get the Slovak word. You give all four forms from your head. No sound, no hints.</p>
+<div class="seg" role="group" aria-label="How you answer"><button data-mode="write">Write</button><button data-mode="say">Say</button></div>
+<ul id="board" lang="sk"></ul><p class="note">White: right on the first try, without Show. A later miss takes it off again. <span id="kn"></span></p>
+<div class="row"><button id="go" class="main">Practice</button><button id="tr">Translation drill</button><button id="ex">Full test, all 19</button><button id="see">See all verbs</button></div>
+<p class="note" id="sv" style="margin:20px 0 0" role="status"></p>
+</div></section>
+
+<style>
+#play{min-height:100%;display:flex;flex-direction:column}
+#bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px}#end{border:0;color:var(--soft)}#cnt{font-weight:700;font-size:17px;border-radius:8px;padding:4px 10px}#cnt.up{animation:up 1.4s}@keyframes up{0%,60%{background:#d3202f;color:#fff}}
+#card{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:20px;padding:8px 16px 14vh;width:100%;max-width:920px;margin:auto}
+#card>*{margin:0;width:100%}.big{font-size:clamp(32px,9vw,64px);line-height:1.1;font-weight:700;overflow-wrap:anywhere}
+.f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;text-align:left}.f>*{font-size:14px;color:var(--soft)}
+.f input{display:block;width:100%;height:56px;font-size:18px;padding:6px 8px;border:2px solid var(--rule);background:var(--bg);color:var(--ink)}.f input:focus-visible{outline-offset:-2px}
+.a{display:block;width:100%;min-height:56px;border:2px solid var(--line);border-radius:8px;background:var(--ok);color:var(--ink);font-size:18px;padding:12px 8px;text-align:left;line-height:1.4}.a.x{border-color:var(--red);background:var(--miss)}
+.a b,td b{color:var(--red)}.u{display:block;font-size:15px;margin-top:4px;color:var(--ink)}u{text-decoration-color:var(--red);text-decoration-thickness:3px}
+.keys{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}.keys .main{flex:1 0 130px;max-width:420px;padding-inline:8px}.keys button:not(.main){min-width:46px;padding:0 10px;min-height:60px}.keys .c{font-size:20px}
+.sh{display:block;width:100%;min-height:44px;margin-top:6px;border:0;padding:4px 8px;font-size:15px;color:var(--soft);text-align:left;text-decoration:underline}.sh.on{font-size:18px;color:var(--ink);background:var(--miss);text-decoration:none}.sh b{color:var(--red)}
+#card .seg{width:auto;align-self:center}#card #pk{width:auto;align-self:center;text-align:center;padding-inline:16px}#cnt{white-space:nowrap}.one{display:grid;gap:8px;max-width:520px;margin:auto;text-align:center;font-size:14px;color:var(--soft)}
+.one input{display:block;width:100%;height:64px;font-size:26px;text-align:center;padding:6px 8px;border:2px solid var(--rule);background:var(--bg);color:var(--ink)}.one input.r{border-color:var(--line);background:var(--ok)}.one .sh{text-align:center}
+#fb b{color:var(--red)}
+#fb{min-height:1.4em;font-weight:700}
+#mic{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:auto;align-self:center}#mic i{width:14px;height:14px;border-radius:50%;background:var(--rule)}#mic.on i{background:#d3202f;animation:p 1.2s infinite}@keyframes p{50%{opacity:.3}}
+#heard{min-height:84px;border:2px solid var(--rule);border-radius:8px;padding:12px;font-size:22px;background:var(--bg);resize:none}#heard:empty::before{content:attr(data-e);color:var(--soft);font-size:17px}
+.help{color:var(--soft);font-size:15px}
+@media(min-width:800px){.f{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-height:560px),(max-width:799px){#card{justify-content:flex-start;padding-top:2vh;gap:14px}}
+</style>
+<section id="play" hidden><div id="bar"><button id="end">Stop</button><span id="cnt"></span><div class="seg" role="group" aria-label="How you answer"><button data-mode="write">Write</button><button data-mode="say">Say</button></div></div><div id="card"></div></section>
+
+<section id="res" class="full" hidden><div><h1 id="rt"></h1><p id="rp"></p><div id="rl"></div><div class="row"><button class="main" id="rb">Done</button></div></div></section>
+<style>#rl article{background:var(--bg);color:var(--ink);border-radius:10px;padding:12px;margin-bottom:12px}#rl h2{font-size:20px;margin:0 0 8px}.full>div:has(#rl){max-width:900px}</style>
+
+<style>
+#all{max-width:1000px;margin:auto;padding:16px 16px 48px}#all h2{font-size:30px;line-height:1.1;margin:16px 0 4px}#all p{margin:0 0 12px;color:var(--soft)}
+table{width:100%;border-collapse:collapse}td{border-bottom:1px solid var(--rule);padding:2px 4px}td button{border:0;padding:6px 4px;text-align:left;width:100%}td.sk{color:var(--soft);font-size:15px}
+@media(max-width:700px){tr{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--rule);padding-block:8px}td{border:0}td.sk{grid-column:1/-1;grid-row:1}}
+</style>
+<section id="all" hidden><button id="back">Back</button><h2>All 19 verbs</h2><p>Tap a word to hear it. “stehen” takes hat; southern Germany and Austria say ist, so both count. Computer voice: Thorsten.</p><table id="tb"></table><p style="margin-top:24px"><button id="reset">Erase my progress</button></p></section>
+
+<script src="audio.js"></script>
+<script>{
+// Forms: Infinitiv|Präsens|Präteritum|Perfekt|Slovak. *x* marks the stem vowel. Order matches the keys in audio.js.
+const V=`s*i*ngen|s*i*ngt|s*a*ng|hat ges*u*ngen|spievať
+s*i*nken|s*i*nkt|s*a*nk|ist ges*u*nken|potápať sa
+tr*i*nken|tr*i*nkt|tr*a*nk|hat getr*u*nken|piť
+beg*i*nnen|beg*i*nnt|beg*a*nn|hat beg*o*nnen|začať
+abb*ie*gen|b*ie*gt ab|b*o*g ab|ist abgeb*o*gen|odbočiť
+anb*ie*ten|b*ie*tet an|b*o*t an|hat angeb*o*ten|ponúknuť
+abschl*ie*ßen|schl*ie*ßt ab|schl*o*ss ab|hat abgeschl*o*ssen|uzavrieť
+anz*ie*hen|z*ie*ht an|z*o*g an|hat angez*o*gen|obliecť si
+bel*ü*gen|bel*ü*gt|bel*o*g|hat bel*o*gen|oklamať
+angr*ei*fen|gr*ei*ft an|gr*i*ff an|hat angegr*i*ffen|napadnúť
+b*ei*ßen|b*ei*ßt|b*i*ss|hat geb*i*ssen|hrýzť
+abg*e*ben|g*i*bt ab|g*a*b ab|hat abgeg*e*ben|dať, odovzdať
+aufg*e*ben|g*i*bt auf|g*a*b auf|hat aufgeg*e*ben|vzdať sa
+*e*ssen|*i*sst|*a*ß|hat geg*e*ssen|jesť
+verg*e*ssen|verg*i*sst|verg*a*ß|hat verg*e*ssen|zabudnúť
+abf*a*hren|f*ä*hrt ab|f*u*hr ab|ist abgef*a*hren|odísť, odcestovať
+ber*a*ten|ber*ä*t|ber*ie*t|hat ber*a*ten|poradiť
+st*e*hen|st*e*ht|st*a*nd|hat/ist gest*a*nden|stáť
+aufst*e*hen|st*e*ht auf|st*a*nd auf|ist aufgest*a*nden|vstať`.split('\n').map(l=>l.split('|'));
+const $=i=>document.getElementById(i),T=['Infinitiv','Präsens','Präteritum','Perfekt'],IDS=V.map((_,i)=>i);
+const pl=w=>w.replace(/\*/g,''),hi=w=>w.replace(/\*(.+?)\*/g,'<b>$1</b>'),shuf=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
+const okFor=w=>w.startsWith('hat/ist')?['hat','ist','hat/ist'].map(x=>x+w.slice(7)):[w];
+
+// ---- matching speech. Recognisers write soundalikes (isst/ist, biss/bis, sang/sank), so compare sounds, not letters
+const ph=w=>w.toLowerCase().replace(/[^a-zäöüß]/g,'').replace(/ß/g,'s').replace(/ä/g,'e').replace(/ie/g,'I').replace(/h(?=en$)/,'').replace(/([aeouüI])h(?![aeiouI])/g,'$1').replace(/(.)\1+/g,'$1').replace(/ck/g,'k').replace(/v/g,'f').replace(/tz/g,'z').replace(/dt$/,'t').replace(/n[gk](?=t?$)/,'N').replace(/b(?=t?$)/,'p').replace(/g(?=t?$)/,'k').replace(/d$/,'t');
+const keyz=ws=>[ws.map(ph).join(''),ph(ws.join(''))];
+const ALSO={isst:['ist'],'aß':['aus'],trank:['krank'],stehen:['stien'],vergisst:['vergießt'],'beißen':['weißen'],'beißt':['weißt'],beginnen:['beginn'],beginnt:['beginn'],'bog ab':['wog ab'],'belügen':['belüben']};
+const hear=(i,text)=>{const W=text.toLowerCase().replace(/[^a-zäöüß]+/g,' ').trim().split(' ').filter(Boolean).map(w=>w==='hart'?'hat':w);
+ const spans=V[i].slice(0,4).map((f,j)=>{const w=pl(f),want=new Set([...okFor(w).map(x=>x.replace('/',' ')),...(ALSO[w]||[])].flatMap(x=>keyz(x.split(' ')))),r=[];
+  for(let a=0;a<W.length;a++)for(let b=a+1;b<=Math.min(W.length,a+3);b++)if(keyz(W.slice(a,b)).some(k=>want.has(k))&&!(j===0&&/^(hat|ist)$/.test(W[a-1]||'')&&b-a===1&&a>1))r.push([a,b]);return r});
+ const best=(j,p)=>{if(j>3)return[];let m=[null,...best(j+1,p)],n=x=>x.filter(Boolean).length;for(const s of spans[j])if(s[0]>=p){const c=[s,...best(j+1,s[1])];if(n(c)>n(m))m=c}return m};
+ const m=best(0,0);m.forEach((s,j)=>{if(!s)m[j]=spans[j].find(x=>!m.some(y=>y&&x[0]<y[1]&&y[0]<x[1]))||null});return m.map(Boolean)};
+window.hearVerb=hear;
+
+// ---- progress. Per verb: a attempts, w / p right answers in a row written / spoken, t attempts overall when last seen. n,s,m come from the first version
+const LS='verb-reps-1';let S={z:0,v:{}};const at=e=>e.a??e.n??0;
+const merge=(a,b)=>{if(!b||!b.v)return a;if((a.z||0)!==(b.z||0))return(a.z||0)>(b.z||0)?a:{z:b.z,v:{...b.v}};const v={...a.v};for(const k in b.v)if(!v[k]||at(b.v[k])>at(v[k]))v[k]={...b.v[k]};return{z:a.z||0,v}};
+try{S=merge(S,JSON.parse(localStorage.getItem(LS)))}catch{}
+const total=()=>Object.values(S.v).reduce((x,e)=>x+at(e),0);
+let ref=null,ready=false,busy=false,dirty=false;
+const push=async()=>{if(!ready||busy||!dirty)return;busy=true;dirty=false;
+ try{await ref.set(JSON.parse(JSON.stringify(S)));$('sv').textContent='Progress saved. Same on phone and laptop.'}catch{dirty=true;$('sv').textContent='Could not save online. Progress is on this device for now.'}
+ busy=false;if(dirty)setTimeout(push,4000)};
+const save=()=>{dirty=true;try{localStorage.setItem(LS,JSON.stringify(S))}catch{}setTimeout(push,800)};
+(async()=>{const local=()=>{if(!ready)$('sv').textContent='Progress is kept on this device only, in this browser.'};const tm=setTimeout(local,10000);
+ try{const[db,u]=await Promise.all([claude.use('db'),claude.use('user')]),id=u&&await u.id();if(!db||!id)return local();
+  ref=db.doc('data/users/'+id+'/progress');
+  ref.onSnapshot(s=>{if(s.metadata&&s.metadata.fromCache)return;clearTimeout(tm);const r=s.exists?s.data():null,b=JSON.stringify(S),mine=total();S=merge(S,r);
+   if(!ready){ready=true;$('sv').textContent='Progress saved. Same on phone and laptop.';if(mine>Object.values(r?.v||{}).reduce((x,e)=>x+at(e),0))save()}
+   if(b!==JSON.stringify(S)){try{localStorage.setItem(LS,JSON.stringify(S))}catch{}if(!$('home').hidden)home()}},local);
+ }catch{local()}})();
+
+// ---- sound: only when the person taps a word. The mic ignores it
+const au=new Audio();let deaf=0;
+const play=k=>{deaf=Date.now()+6e4;au.onended=au.onerror=()=>deaf=Date.now()+900;au.src='data:audio/mpeg;base64,'+A[k];au.play().catch(()=>deaf=0)};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b)play(b.dataset.k)});
+
+// ---- microphone
+let D=null,mic='idle',fin='',part='',drop=false,onHear=null,micMsg='';
+const WHY={not_granted:'The microphone is blocked for this page. Allow it in the page’s permissions, or use Write.',dismissed:'Tap the button again and allow the microphone.',rate_limited:'The microphone is busy. Try again in a moment.',upstream_error:'The microphone did not work. Try again.',time_limit:'Tap to listen again.',hidden:'Tap to listen again.'};
+const listen=()=>{if(!D||mic!=='idle'||tr==='de')return;micMsg='';D.start({language:'de'}).catch(e=>{if(e.code==='unavailable'){D=null;if(cur&&mode==='say'&&!cur.shown)card();return}micMsg=WHY[e.code]??'';drawMic()})};
+const unlisten=()=>{if(D&&mic!=='idle')D.stop().catch(()=>{})};
+const drawMic=()=>{const b=$('mic');if(!b)return;const on=mic==='listening';b.className=on?'on':'';b.lastChild.textContent=on?'Listening. Tap to stop':mic==='idle'?'Tap to speak':'One moment';if($('fb')&&micMsg)$('fb').textContent=micMsg;if($('heard'))$('heard').dataset.e=on?'Say all four forms in order.':'Tap the button, then say all four forms in order.'};
+const webDict=()=>{const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR)return null;let r=null,want=false;const P=[],Fh=[],Sh=[],emit=(a,e)=>a.forEach(f=>f(e));
+ const open=(res,rej)=>{r=new SR();r.lang='de-DE';r.continuous=true;r.interimResults=true;let why='';
+  r.onstart=()=>{emit(Sh,{state:'listening'});res&&res()};
+  r.onresult=e=>{let p='';for(let k=e.resultIndex;k<e.results.length;k++){const t=e.results[k][0].transcript;if(e.results[k].isFinal)emit(Fh,{text:' '+t.trim()});else p+=t}emit(P,{text:p})};
+  r.onerror=e=>{why=e.error==='not-allowed'||e.error==='service-not-allowed'?'not_granted':e.error==='no-speech'||e.error==='aborted'?'':'upstream_error'};
+  r.onend=()=>{if(want&&!why)return open();want=false;emit(Sh,{state:'idle',reason:why||'stopped'});if(why&&rej)rej({code:why})};
+  try{r.start()}catch{want=false;rej&&rej({code:'upstream_error'})}};
+ return{start(){if(want)return Promise.resolve();want=true;emit(Sh,{state:'starting'});return new Promise(open)},stop(){want=false;try{r&&r.stop()}catch{}return Promise.resolve()},active(){return want},onPartial(f){P.push(f)},onFinal(f){Fh.push(f)},onState(f){Sh.push(f)}}};
+(async()=>{await null;try{D=await claude.use('dictation')}catch{D=window.claude?null:webDict()}if(!D)return;
+ const ev=()=>{if(Date.now()>deaf)onHear&&onHear()};
+ D.onPartial(({text})=>{if(drop||Date.now()<deaf)return;part=text;ev()});
+ D.onFinal(({text})=>{part='';if(drop){drop=false;return}if(Date.now()<deaf)return;fin+=(fin&&!/^\s/.test(text)?' ':'')+text;ev()});
+ D.onState(({state,reason})=>{mic=state;if(state==='idle'){drop=false;if(reason&&WHY[reason])micMsg=WHY[reason]}else if(state==='listening')micMsg='';drawMic()});
+ if(cur&&mode==='say'&&!cur.shown&&!($('heard')&&$('heard').value))card()})();
+
+// ---- choosing the next verb: a fresh random draw from all 19 every time, known ones too. Only the last 3 sit out.
+// Verbs missed or revealed are 3 times as likely as known ones, untried ones 2 times
+let mode='write';try{mode=localStorage.getItem('verb-mode')==='say'?'say':'write'}catch{}
+let tr=null,dir='sk';try{dir=localStorage.getItem('verb-dir')==='de'?'de':'sk'}catch{}
+const fld=()=>tr==='de'?'td':tr?(mode==='say'?'tp':'tk'):mode==='say'?'p':'w',st=i=>S.v[i]?.[fld()],known=()=>IDS.filter(i=>st(i)>=1).length;
+let recent=[],cur=null,exam=null;
+const pick=()=>{const o=IDS.filter(i=>!recent.includes(i)),w=i=>st(i)===undefined?2:st(i)?1:3;let x=Math.random()*o.reduce((a,i)=>a+w(i),0);for(const i of o)if((x-=w(i))<0)return i;return o[o.length-1]};
+const record=(i,ok)=>{const e=S.v[i]??={n:0},k=fld();e.a=at(e)+1;e.t=total();e[k]=ok?(e[k]||0)+1:0;save()};
+
+// ---- the card
+const nz=s=>s.toLowerCase().trim().replace(/\s+/g,' ');
+const diff=(el,t,o)=>{let a=0,b=0;while(a<t.length&&t[a]===o[a])a++;while(b<t.length-a&&b<o.length-a&&t[t.length-1-b]===o[o.length-1-b])b++;const u=document.createElement('u');u.textContent=t.slice(a,t.length-b);el.append(t.slice(0,a),u,t.slice(t.length-b))};
+const answers=(i,ok,wrote)=>{const g=document.createElement('div');g.className='f';g.lang='de';
+ V[i].slice(0,4).forEach((f,j)=>{const d=document.createElement('div');d.innerHTML=T[j]+`<button type="button" class="a${ok[j]?'':' x'}" data-k="${i}-${j}" title="Hear it">${hi(f)}</button>`;
+  if(!ok[j]&&wrote){const u=document.createElement('span');u.className='u';if(wrote[j]){u.append('You wrote: ');diff(u,wrote[j],okFor(pl(f))[0])}else u.append('Left empty');d.append(u)}g.append(d)});return g};
+const next=()=>{clearTimeout(cur?.tm);if(exam){if(exam.q.length===0)return result();cur={i:exam.q.shift(),first:true};return card()}
+ const i=pick();recent=[...recent,i].slice(-3);cur={i,first:true};card()};
+const count=()=>{$('cnt').textContent=exam?(19-exam.q.length)+' of 19':known()+' of 19 known'};
+// one reveal button per form; the button turns into the answer, so typed text and the rest of the card stay put
+const peek=j=>exam?'':`<button type="button" class="sh" data-p="${j}" tabindex="-1" aria-label="Show ${T[j]}">Show</button>`;
+const wire=(i,after)=>{const P=[...$('card').querySelectorAll('.sh')],all=$('idk');if(!all)return;
+ const set=(b,on)=>{const j=b.dataset.p;b.classList.toggle('on',on);b.setAttribute('aria-label',(on?'Hide ':'Show ')+T[j]);if(on){cur.help=true;b.innerHTML=hi(V[i][j])}else b.textContent='Show';all.textContent=P.every(x=>x.classList.contains('on'))?'Hide all':'Show all'};
+ P.forEach(b=>b.onclick=()=>{set(b,!b.classList.contains('on'));after&&after(+b.dataset.p)});
+ all.onclick=()=>{const on=!P.every(x=>x.classList.contains('on'));P.forEach(b=>set(b,on));after&&after()}};
+const card=()=>{if(tr)return drill();const i=cur.i,C=$('card');cur.shown=false;count();fin='';if(part)drop=true;part='';
+ C.innerHTML=`<p class="big" lang="sk">${V[i][4]}</p>`;
+ if(mode==='write'){
+  C.insertAdjacentHTML('beforeend',`<form id="fm" style="display:grid;gap:16px"><div class="f" lang="de">${T.map((t,j)=>`<div><label>${t}<input id="w${j}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="next"></label>${peek(j)}</div>`).join('')}</div><div class="keys"><button type="button" class="c">ä</button><button type="button" class="c">ü</button><button type="button" class="c">ß</button>${exam?'':'<button type="button" id="idk">Show all</button>'}<button class="main" id="m">Check</button></div></form>`);
+  if(exam)$('m').textContent='Next';
+  const I=[0,1,2,3].map(j=>$('w'+j));let foc=I[0];I.forEach((a,j)=>{a.value=cur.v?.[j]||'';a.onfocus=()=>foc=a;a.oninput=()=>cur.v=I.map(x=>x.value)});
+  C.querySelectorAll('.c').forEach(b=>b.onclick=()=>{foc.setRangeText(b.textContent,foc.selectionStart,foc.selectionEnd,'end');foc.oninput();foc.focus()});
+  const done=()=>{const w=I.map(a=>nz(a.value));judge(w.map((x,j)=>okFor(pl(V[i][j])).includes(x)),w)};
+  // Enter walks through the boxes, then checks. The button checks at once, empty boxes count as wrong
+  I.forEach((a,j)=>a.onkeydown=e=>{if(e.key!=='Enter'||e.isComposing)return;e.preventDefault();j<3?I[j+1].focus():done()});
+  $('fm').onsubmit=e=>{e.preventDefault();done()};wire(i,j=>(j===undefined?foc:I[j]).focus());(I.find(a=>!a.value)||I[0]).focus({preventScroll:true});return}
+ C.insertAdjacentHTML('beforeend',(D?`<button type="button" id="mic"><i></i><span></span></button><div id="heard" lang="de" aria-live="polite"></div>`:`<textarea id="heard" lang="de" rows="2" aria-label="What you said" autocomplete="off" spellcheck="false"></textarea><p class="help">This app has no direct microphone. Tap the box, press the mic on your keyboard (set to German) and say all four forms. In Chrome, Edge or the Claude desktop app the page listens by itself.</p>`)+(exam?'':`<div class="f" lang="de">${T.map((t,j)=>`<div>${t}${peek(j)}</div>`).join('')}</div>`)+`<p id="fb" role="status"></p><div class="keys">${exam?'':'<button type="button" id="idk">Show all</button>'}<button class="main" id="m">${exam?'Next':'Check'}</button></div>`);
+ const text=()=>D?(fin+' '+part).trim():$('heard').value;
+ const done=()=>{const t=text();judge(hear(i,t),null,t)};
+ $('m').onclick=done;wire(i);
+ const auto=()=>{clearTimeout(cur.tm);if(!cur.shown&&hear(i,text()).every(Boolean))cur.tm=setTimeout(()=>{if(!cur.shown&&cur.i===i)done()},part?2000:500)};
+ if(D){$('mic').onclick=()=>mic==='idle'?listen():unlisten();onHear=()=>{if(cur.shown||!$('heard'))return;$('heard').textContent=text();auto()};drawMic()}else{$('heard').oninput=auto;$('heard').focus({preventScroll:true})}};
+
+const judge=(ok,wrote,said)=>{const i=cur.i,all=ok.every(Boolean),C=$('card');if(cur.shown)return;cur.shown=true;clearTimeout(cur.tm);if(wrote)cur.v=wrote.map((x,j)=>ok[j]?x:'');
+ if(exam){exam.r.push({i,ok,wrote,said});record(i,all);return next()}
+ cur.was??=st(i);if(cur.first)record(i,all&&!cur.help);const first=cur.first,up=first&&all&&!cur.help&&!cur.was;cur.first=false;count();if(up){const n=$('cnt');n.classList.remove('up');void n.offsetWidth;n.classList.add('up')}
+ C.innerHTML=`<p class="big" lang="sk">${V[i][4]}</p>`;C.append(answers(i,ok,wrote));
+ if(said!==undefined&&!all){const p=document.createElement('p');p.className='help';p.textContent=said?'I heard: '+said:'I heard nothing.';C.append(p)}
+ C.insertAdjacentHTML('beforeend',`<p id="fb" role="status">${all?(first&&cur.help?'Right, but with help. Not counted yet.':up?'First try! '+known()+' of 19 known.':first?'All right.':'Right. Get it on the first try next time to count it.'):said===undefined?'Look at the red ones. Then hide them and write only those again.':'Look at the red ones. Then hide them and do it from your head.'}</p><div class="keys">${!all&&said?'<button type="button" id="mis">I said it right</button>':''}<button class="main" id="m">${all?'Next':'Hide and try again'}</button></div>`);
+ $('m').onclick=all?next:card;$('m').focus({preventScroll:true});
+ if($('mis'))$('mis').onclick=()=>{if(first){const e=S.v[i];e[fld()]=(cur.was||0)+1;save();count()}next()};
+ if(all)cur.tm=setTimeout(next,first?1600:2200)};
+const result=()=>{unlisten();const r=exam.r,v=r.filter(x=>x.ok.every(Boolean)).length,f=r.reduce((a,x)=>a+x.ok.filter(Boolean).length,0);exam=null;cur=null;
+ $('rt').textContent=v+' of 19 verbs right';$('rp').textContent=f+' of 76 forms right.'+(v<19?' These had mistakes. Write each one by hand, once.':'');
+ $('rl').replaceChildren(...r.filter(x=>!x.ok.every(Boolean)).map(x=>{const a=document.createElement('article'),h=document.createElement('h2');h.lang='sk';h.textContent=V[x.i][4];a.append(h,answers(x.i,x.ok,x.wrote));if(x.said!==undefined){const p=document.createElement('p');p.className='help';p.style.margin='8px 0 0';p.textContent=x.said?'I heard: '+x.said:'I heard nothing.';a.append(p)}return a}));view('res');push()};
+
+// ---- translation drill: one word, one answer, fast. Slovak answers ignore accents, sa/si and which meaning you pick
+const slv=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\([^)]*\)/g,' ').replace(/[^a-z ]/g,' ').replace(/\b(sa|si)\b/g,' ').replace(/\s+/g,' ').trim();
+const drill=()=>{const i=cur.i,C=$('card'),de=tr==='de',say=!de&&mode==='say',want=de?V[i][4].replace(/\s*\(si\)/,' si'):pl(V[i][0]);
+ cur.shown=false;count();fin='';if(part)drop=true;part='';
+ const ok=x=>de?V[i][4].split(',').map(slv).concat(slv(V[i][4])).includes(slv(x)):nz(x)===want;
+ C.innerHTML=`<div class="seg" role="group" aria-label="Direction"><button data-dir="sk">Slovak → German</button><button data-dir="de">German → Slovak</button></div><p class="big" lang="${de?'de':'sk'}">${de?pl(V[i][0]):V[i][4]}</p>`
+  +(say?(D?`<button type="button" id="mic"><i></i><span></span></button><div id="heard" lang="de" aria-live="polite"></div>`:`<textarea id="heard" lang="de" rows="1" aria-label="What you said" autocomplete="off" spellcheck="false"></textarea><p class="help">Tap the box and use the mic on your keyboard, set to German.</p>`)
+   :`<form id="fm" class="one"><label>${de?'In Slovak':'Infinitiv'}<input id="w0" lang="${de?'sk':'de'}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done"></label></form>`)
+  +`<button type="button" class="sh" id="pk" tabindex="-1">Show</button><p id="fb" role="status">${de&&mode==='say'?'German → Slovak is typed only.':''}</p><div class="keys">${!de&&!say?'<button type="button" class="c">ä</button><button type="button" class="c">ü</button><button type="button" class="c">ß</button>':''}<button class="main" id="m">Check</button></div>`;
+ C.querySelectorAll('[data-dir]').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.dir===tr);b.onclick=()=>{if(tr===b.dataset.dir)return;tr=dir=b.dataset.dir;try{localStorage.setItem('verb-dir',dir)}catch{}clearTimeout(cur.tm);recent=[];if(tr==='de')unlisten();else if(mode==='say')listen();next()}});
+ const pk=$('pk'),fb=$('fb'),inp=$('w0');
+ pk.onclick=()=>{const on=!pk.classList.contains('on');pk.classList.toggle('on',on);if(on){cur.help=true;pk.textContent=want}else pk.textContent='Show';(inp||pk).focus()};
+ const win=()=>{if(cur.shown)return;cur.shown=true;clearTimeout(cur.tm);cur.was??=st(i);const first=cur.first,clean=first&&!cur.help;
+  if(first)record(i,clean);cur.first=false;const up=clean&&!cur.was;count();if(up){const n=$('cnt');n.classList.remove('up');void n.offsetWidth;n.classList.add('up')}
+  if(inp){inp.className='r';inp.readOnly=true}fb.textContent=cur.help&&first?'Right, but with help. Not counted yet.':up?'First try! '+known()+' of 19 known.':'Right.';$('m').textContent='Next';
+  cur.tm=setTimeout(next,clean?(up?1300:700):1200)};
+ const lose=x=>{if(cur.first){cur.was??=st(i);record(i,false);cur.first=false;count()}fb.textContent='';const b=document.createElement('b');b.textContent=want;b.lang=de?'sk':'de';fb.append('It is ',b,'. ');
+  if(x&&!de){const u=document.createElement('span');u.append('You wrote: ');diff(u,nz(x),want);fb.append(u,'. ')}fb.append(say?'Say it again.':'Type it again.')};
+ if(!say){C.querySelectorAll('.c').forEach(b=>b.onclick=()=>{inp.setRangeText(b.textContent,inp.selectionStart,inp.selectionEnd,'end');inp.focus()});
+  const go=()=>{if(cur.shown)return next();const x=inp.value;if(!x.trim())return inp.focus();if(ok(x))return win();lose(x);inp.value='';inp.focus()};
+  $('fm').onsubmit=e=>{e.preventDefault();go()};$('m').onclick=go;inp.focus({preventScroll:true});return}
+ const text=()=>D?(fin+' '+part).trim():$('heard').value,heard=()=>hear(i,text())[0];
+ $('m').onclick=()=>{if(cur.shown)return next();if(heard())return win();const t=text();lose();if(t){const p=document.createElement('span');p.append(' I heard: '+t+'.');fb.append(p);}fin='';if(part)drop=true;part='';if(D)$('heard').textContent='';else $('heard').value=''};
+ const auto=()=>{clearTimeout(cur.tm);if(!cur.shown&&heard())cur.tm=setTimeout(()=>{if(!cur.shown&&cur.i===i)win()},part?900:300)};
+ if(D){$('mic').onclick=()=>mic==='idle'?listen():unlisten();onHear=()=>{if(cur.shown||!$('heard'))return;$('heard').textContent=text();auto()};drawMic()}else{$('heard').oninput=auto;$('heard').focus({preventScroll:true})}};
+
+// ---- screens
+const view=v=>{for(const x of['home','play','all','res'])$(x).hidden=x!==v;scrollTo(0,0)};
+const segs=()=>document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===mode));
+const home=()=>{segs();$('board').innerHTML=IDS.map(i=>[V[i],i]).sort((x,y)=>x[0][4].localeCompare(y[0][4],'sk')).map(([f,i])=>`<li class="s${st(i)?1:0}">${f[4]}</li>`).join('');$('kn').textContent=known()+' of 19 known, '+(mode==='say'?'spoken.':'written.')};
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{if(mode===b.dataset.mode)return;mode=b.dataset.mode;try{localStorage.setItem('verb-mode',mode)}catch{}
+ if($('play').hidden)return home();segs();clearTimeout(cur.tm);if(mode==='say')listen();else unlisten();if(cur.shown&&(tr||!cur.first)&&$('m').textContent==='Next')next();else card()});
+const begin=(x,t=null)=>{exam=x;tr=t;cur=null;recent=[];segs();view('play');if(mode==='say')listen();next()};
+$('go').onclick=()=>begin(null);$('tr').onclick=()=>begin(null,dir);$('ex').onclick=()=>begin({q:shuf(IDS),r:[]});
+$('end').onclick=()=>{clearTimeout(cur?.tm);cur=null;exam=null;tr=null;unlisten();home();view('home');push()};
+$('rb').onclick=()=>{home();view('home')};
+$('tb').innerHTML=V.map((f,i)=>'<tr>'+f.slice(0,4).map((w,j)=>`<td><button lang="de" data-k="${i}-${j}"><span>${hi(w)}</span></button></td>`).join('')+`<td class="sk" lang="sk">${f[4]}</td></tr>`).join('');
+$('see').onclick=()=>view('all');$('back').onclick=()=>{au.pause();home();view('home')};
+let sure=0;$('reset').onclick=()=>{if(!sure){sure=1;$('reset').textContent='Tap again to erase everything';setTimeout(()=>{sure=0;$('reset').textContent='Erase my progress'},4000);return}sure=0;S={z:Date.now(),v:{}};save();$('reset').textContent='Erased'};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)push()});
+home();
+}</script>
+</body></html>
